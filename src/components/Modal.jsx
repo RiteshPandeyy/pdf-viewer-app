@@ -13,7 +13,6 @@ export default function Modal({ children, onClose, show }) {
     }
   }, [show]);
 
-  // ✅ Close on Escape key
   useEffect(() => {
     const handleEsc = (e) => {
       if (e.key === "Escape") onClose();
